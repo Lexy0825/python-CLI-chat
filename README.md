@@ -7,6 +7,8 @@ La prima versione di questa chat l'ho scritta a mano 3 anni fa, per la scuola
 In questa cartella trovi ancora quella originale (`chat_server_originale.py` e
 `chat_client_originale.py`).
 
+> Fun fact: veniva usata per far copiare i miei compagni in laboratorio di informatica nelle verifiche di C.
+
 Questa versione invece è molto *vibecoded*: l'ho fatta per divertimento, con
 l'aiuto di un agente AI. L'idea era tenere la chat originale e aggiungerci una
 interfaccia Textual (solo tastiera), invio di file e cartelle, immagini Sixel
