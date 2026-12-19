@@ -1,4 +1,4 @@
-# Chat TUI - versione LAN
+# Chat TUI 
 
 ## Cos'è
 
